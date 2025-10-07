@@ -33,7 +33,9 @@ The Looker Studio report includes the following:
 
 ## 💡 Key Insights  
 - Best-selling products are Mixer, Cake Pans, Flour, Fondant, Butter.  
-- Average order value of ₦13,726, showing steady growth over time.  
+- Average order value of ₦13,726, showing steady growth over time.
+- Tools accounted for the majority of sales, highlighting strong demand.
+- Sales peaked in March, suggesting seasonal demand
 - Revenue is trending upward month to month.  
 
 ---
